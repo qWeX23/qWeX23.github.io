@@ -61,9 +61,9 @@ class SiteParser(HTMLParser):
                 self.local_refs.append(parsed.path)
 
         if tag == "script" and attr.get("src"):
-            self.scripts.append(attr["src"])
+            self.scripts.append(urlsplit(attr["src"]).path)
         if tag == "link" and attr.get("rel") == "stylesheet":
-            self.stylesheets.append(attr.get("href", ""))
+            self.stylesheets.append(urlsplit(attr.get("href", "")).path)
 
 
 def main() -> int:
