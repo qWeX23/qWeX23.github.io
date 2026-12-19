@@ -7,11 +7,418 @@
     <meta name="theme-color" content="#0f1419" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="stylesheet" href="/styles.css" />
     <title>Ben Churchill</title>
-    <script type="module" crossorigin src="/assets/index-CjrS1f6D.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-C5TXi8e3.css">
+    <script defer src="/app.js"></script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+    <nav class="sticky top-0 z-50 qwex-nav py-2 md:py-2 px-3">
+      <ul class="hidden md:flex justify-center">
+        <li><a href="#intro">Intro</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="md:hidden flex items-center justify-between">
+        <a href="#intro" class="text-[var(--qwex-accent)] font-bold text-base">BC</a>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="qwex-hamburger p-2 -mr-2"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <div id="hamburger-lines" class="hamburger-lines">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+
+      <div id="mobile-menu-overlay" class="md:hidden mobile-menu-overlay">
+        <ul id="mobile-menu" class="mobile-menu">
+          <li style="animation-delay: 0ms"><a href="#intro">Intro</a></li>
+          <li style="animation-delay: 50ms"><a href="#projects">Projects</a></li>
+          <li style="animation-delay: 100ms"><a href="#blog">Blog</a></li>
+          <li style="animation-delay: 150ms"><a href="#about">About</a></li>
+          <li style="animation-delay: 200ms"><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section
+      id="intro"
+      class="flex flex-col items-center justify-start qwex-hero px-4 py-8 sm:py-10 text-center animate-fade-in-up"
+    >
+      <h1 class="qwex-title terminal-cursor font-semibold text-xl sm:text-2xl md:text-3xl lg:text-[var(--qwex-fs-xxl)] leading-tight">I am Benjamin Churchill</h1>
+      <p class="max-w-prose text-[var(--qwex-muted)] text-xs sm:text-sm md:text-base mt-2">
+        Software Engineer | Full-stack Developer | Problem Solver
+      </p>
+    </section>
+
+    <section
+      id="projects"
+      class="flex flex-col items-center justify-start gap-4 sm:gap-5 px-4 py-6 sm:py-8 text-center animate-fade-in-up"
+    >
+      <div class="qwex-hero">
+        <h1 class="qwex-title text-lg sm:text-xl md:text-2xl font-semibold">Projects</h1>
+        <p class="text-sm sm:text-base opacity-80 mt-1">Building cool stuff, one repo at a time</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 md:gap-5 max-w-5xl w-full justify-items-center">
+        <!-- Valeria: Card Kingdoms Score Card -->
+        <div class="qwex-card group relative overflow-hidden w-full max-w-md" style="animation-delay: 0ms">
+          <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+          <div class="relative z-10 p-3 sm:p-4 p-1 sm:p-2">
+            <h2 class="text-base sm:text-lg font-semibold mb-2 group-hover:text-[var(--qwex-accent)] transition-colors duration-200">
+              Valeria: Card Kingdoms Score Card
+            </h2>
+            <p class="text-[var(--qwex-muted)] mb-3 sm:mb-4 text-xs sm:text-sm text-left">
+              Official score tracker for Valeria: Card Kingdoms with Duke selection and live scoring.
+            </p>
+            <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5 mb-3 sm:mb-5 text-left">
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Duke selector with portrait art and rule-accurate scoring</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Quick +/- counters for resources, monsters, and domain points</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Live total score updates for endgame scoring</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Built for fast tabletop use on mobile</span></li>
+            </ul>
+            <div class="mb-3 sm:mb-4 text-left border-t border-[var(--qwex-border)] pt-3 sm:pt-4">
+              <p class="text-[0.65rem] sm:text-[0.7rem] uppercase tracking-[0.2em] text-[var(--qwex-muted)] mb-2">
+                Implementation
+              </p>
+              <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5">
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>React (Create React App) frontend</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Custom Duke scoring engine</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Asset-driven UI with official game art</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Deployed on GitHub Pages</span></li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+              <a
+                href="https://qwex.co/symmetrical-robot/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Valeria: Card Kingdoms Score Card website (opens in new tab)"
+                class="qwex-btn inline-flex items-center gap-2 text-xs sm:text-sm px-3 py-2 min-h-[44px] group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200"
+              >
+                VISIT
+              </a>
+              <a
+                href="https://github.com/qWeX23/symmetrical-robot"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Valeria: Card Kingdoms Score Card source code on GitHub (opens in new tab)"
+                class="qwex-link inline-flex items-center gap-2 px-3 py-2 text-xs sm:text-sm min-h-[44px] border border-[var(--qwex-border)] rounded-lg hover:border-[var(--qwex-accent-2)] hover:bg-[var(--qwex-accent-2)] hover:bg-opacity-10 transition-all duration-200 active:scale-95"
+              >
+                SOURCE
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- The Chicken API -->
+        <div class="qwex-card group relative overflow-hidden w-full max-w-md" style="animation-delay: 100ms">
+          <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+          <div class="relative z-10 p-3 sm:p-4 p-1 sm:p-2">
+            <h2 class="text-base sm:text-lg font-semibold mb-2 group-hover:text-[var(--qwex-accent)] transition-colors duration-200">
+              The Chicken API
+            </h2>
+            <p class="text-[var(--qwex-muted)] mb-3 sm:mb-4 text-xs sm:text-sm text-left">
+              ChickenAPI is an open-source, AI-driven data platform for chicken breeds and individual bird tracking.
+            </p>
+            <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5 mb-3 sm:mb-5 text-left">
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Automated research agents validate and update breed data from real-world sources</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Individual chicken identity records (not just static breed metadata)</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Dedicated AI agent that discovers, filters, and publishes novel chicken facts</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Designed as a public API with transparent data sourcing</span></li>
+            </ul>
+            <div class="mb-3 sm:mb-4 text-left border-t border-[var(--qwex-border)] pt-3 sm:pt-4">
+              <p class="text-[0.65rem] sm:text-[0.7rem] uppercase tracking-[0.2em] text-[var(--qwex-muted)] mb-2">
+                Implementation
+              </p>
+              <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5">
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Kotlin / Spring Boot backend</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>KOOG agent framework with Ollama as the LLM inference layer</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Google Sheets used as a lightweight, auditable datastore</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Dockerized deployment on Render</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Fully open source on GitHub</span></li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+              <a
+                href="https://chickenapi.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit The Chicken API website (opens in new tab)"
+                class="qwex-btn inline-flex items-center gap-2 text-xs sm:text-sm px-3 py-2 min-h-[44px] group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200"
+              >
+                VISIT
+              </a>
+              <a
+                href="https://github.com/qWeX23/chicken-api"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View The Chicken API source code on GitHub (opens in new tab)"
+                class="qwex-link inline-flex items-center gap-2 px-3 py-2 text-xs sm:text-sm min-h-[44px] border border-[var(--qwex-border)] rounded-lg hover:border-[var(--qwex-accent-2)] hover:bg-[var(--qwex-accent-2)] hover:bg-opacity-10 transition-all duration-200 active:scale-95"
+              >
+                SOURCE
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Music Link Swap -->
+        <div class="qwex-card group relative overflow-hidden w-full max-w-md" style="animation-delay: 200ms">
+          <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+          <div class="relative z-10 p-3 sm:p-4 p-1 sm:p-2">
+            <h2 class="text-base sm:text-lg font-semibold mb-2 group-hover:text-[var(--qwex-accent)] transition-colors duration-200">
+              Music Link Swap
+            </h2>
+            <p class="text-[var(--qwex-muted)] mb-3 sm:mb-4 text-xs sm:text-sm text-left">
+              Convert music links between streaming services.
+            </p>
+            <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5 mb-3 sm:mb-5 text-left">
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Dead simple app to swap between Spotify and Apple Music</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Convert links from service to service quickly and easily</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Clean, shareable URLs for sending to friends</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Raycast extension coming soon</span></li>
+            </ul>
+            <div class="mb-3 sm:mb-4 text-left border-t border-[var(--qwex-border)] pt-3 sm:pt-4">
+              <p class="text-[0.65rem] sm:text-[0.7rem] uppercase tracking-[0.2em] text-[var(--qwex-muted)] mb-2">
+                Implementation
+              </p>
+              <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5">
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Go backend API serving HTML and JSON</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>HTMX frontend for partial page updates</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Custom Spotify/Apple Music link resolver</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Self-hosted behind Cloudflare Tunnel</span></li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+              <a
+                href="https://music-link-swap.qwex.co/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Music Link Swap website (opens in new tab)"
+                class="qwex-btn inline-flex items-center gap-2 text-xs sm:text-sm px-3 py-2 min-h-[44px] group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200"
+              >
+                VISIT
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tanks -->
+        <div class="qwex-card group relative overflow-hidden w-full max-w-md" style="animation-delay: 300ms">
+          <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+          <div class="relative z-10 p-3 sm:p-4 p-1 sm:p-2">
+            <h2 class="text-base sm:text-lg font-semibold mb-2 group-hover:text-[var(--qwex-accent)] transition-colors duration-200">
+              Tanks
+            </h2>
+            <p class="text-[var(--qwex-muted)] mb-3 sm:mb-4 text-xs sm:text-sm text-left">
+              A command center for running AI-driven tank battles.
+            </p>
+            <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5 mb-3 sm:mb-5 text-left">
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Configure Red/Blue commanders with scripted archetypes or LLM-driven strategies</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Live battle runs with manual and AI control options</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Battle history with detailed match records</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Strategy guide with unit roles, tactics, and balance tables</span></li>
+            </ul>
+            <div class="mb-3 sm:mb-4 text-left border-t border-[var(--qwex-border)] pt-3 sm:pt-4">
+              <p class="text-[0.65rem] sm:text-[0.7rem] uppercase tracking-[0.2em] text-[var(--qwex-muted)] mb-2">
+                Implementation
+              </p>
+              <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5">
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>HTML5 canvas single-page battle view with custom multi-layer rendering</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Server-rendered pages for setup, guide, and history</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>TypeScript engine and API running on Bun</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>LLM-driven commanders via Ollama</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>SQLite for battle storage</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Self-hosted behind Cloudflare Tunnel</span></li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+              <a
+                href="https://tanks.qwex.co/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Tanks website (opens in new tab)"
+                class="qwex-btn inline-flex items-center gap-2 text-xs sm:text-sm px-3 py-2 min-h-[44px] group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200"
+              >
+                VISIT
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secret Project CA -->
+        <div class="qwex-card group relative overflow-hidden w-full max-w-md" style="animation-delay: 400ms">
+          <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+          <div class="relative z-10 p-3 sm:p-4 p-1 sm:p-2">
+            <h2 class="text-base sm:text-lg font-semibold mb-2 group-hover:text-[var(--qwex-accent)] transition-colors duration-200">
+              Secret Project CA
+            </h2>
+            <p class="text-[var(--qwex-muted)] mb-3 sm:mb-4 text-xs sm:text-sm min-h-[2rem] sm:min-h-[2.5rem] flex items-center justify-center">
+              <span class="text-xs sm:text-sm opacity-60">[ CLASSIFIED ]</span>
+            </p>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3"></div>
+          </div>
+        </div>
+
+        <!-- Project Dot Delta -->
+        <div class="qwex-card group relative overflow-hidden w-full max-w-md" style="animation-delay: 500ms">
+          <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+          <div class="relative z-10 p-3 sm:p-4 p-1 sm:p-2">
+            <h2 class="text-base sm:text-lg font-semibold mb-2 group-hover:text-[var(--qwex-accent)] transition-colors duration-200">
+              Project Dot Delta
+            </h2>
+            <p class="text-[var(--qwex-muted)] mb-3 sm:mb-4 text-xs sm:text-sm min-h-[2rem] sm:min-h-[2.5rem] flex items-center justify-center">
+              <span class="text-xs sm:text-sm opacity-60">[ CLASSIFIED ]</span>
+            </p>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="blog"
+      class="flex flex-col items-center justify-start gap-4 sm:gap-5 px-4 py-6 sm:py-8 text-center animate-fade-in-up"
+    >
+      <div class="qwex-hero">
+        <h1 class="qwex-title text-lg sm:text-xl md:text-2xl font-semibold">Blog</h1>
+        <p class="text-sm sm:text-base opacity-80 mt-1">Thoughts and insights</p>
+      </div>
+
+      <div class="qwex-card group relative overflow-hidden max-w-2xl w-full mx-4 sm:mx-0">
+        <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+        <div class="relative z-10 p-3 sm:p-4">
+          <ul class="flex flex-col gap-2 sm:gap-3">
+            <li>
+              <button
+                type="button"
+                class="qwex-btn group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200 inline-flex items-center gap-2 text-xs sm:text-sm min-h-[44px] px-3 py-2 active:scale-95"
+                data-post="hello.md"
+                style="animation-delay: 0ms"
+              >
+                <span class="truncate">hello.md</span>
+                <span class="text-xs ml-1" data-close-label hidden>[close]</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <article
+        id="blog-article"
+        class="qwex-card mt-2 sm:mt-3 text-left opacity-0 max-w-4xl w-full mx-4 sm:mx-0 relative p-3 sm:p-4"
+        hidden
+      >
+        <button
+          type="button"
+          id="blog-close"
+          class="absolute top-2 right-2 sm:top-4 sm:right-4 text-[var(--qwex-muted)] hover:text-[var(--qwex-accent)] transition-colors duration-200 p-2 min-w-[44px] min-h-[44px] flex items-center justify-center hover:bg-[var(--qwex-border)] rounded-lg active:scale-95"
+          aria-label="Close post"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+        <div id="blog-content" class="prose prose-invert max-w-none pr-10 sm:pr-12 text-xs sm:text-sm"></div>
+      </article>
+
+      <template data-post="hello.md"><h1>Blog 0</h1><p>Hello world. We are rendering markdown in react. We should do this more often.</p></template>
+    </section>
+
+    <section
+      id="about"
+      class="flex flex-col items-center justify-start gap-4 sm:gap-5 px-4 py-6 sm:py-8 text-center animate-fade-in-up"
+    >
+      <div class="qwex-hero">
+        <h1 class="qwex-title text-lg sm:text-xl md:text-2xl font-semibold">About</h1>
+      </div>
+
+      <div class="qwex-card group relative overflow-hidden max-w-2xl mx-4 sm:mx-0">
+        <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+        <div class="relative z-10 p-3 sm:p-4">
+          <div class="mb-4 sm:mb-6">
+            <img
+              src="/headshot.JPG"
+              alt="Profile"
+              class="rounded-sm w-20 h-20 sm:w-24 sm:h-24 object-cover mx-auto border border-[var(--qwex-border)] group-hover:border-[var(--qwex-accent)] transition-colors duration-300"
+            />
+          </div>
+          <p class="text-[var(--qwex-muted)] leading-relaxed mb-3 text-xs sm:text-sm">
+            Fullstack software engineer with a backend focus. New father, builder,
+            and lifelong tinkerer—when I'm not coding, you'll find me in the
+            garden or at the board game table.
+          </p>
+          <div class="text-xs text-[var(--qwex-accent-2)] opacity-80">
+            coding • gardening • board games
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="contact"
+      class="flex flex-col items-center justify-start gap-4 sm:gap-5 px-4 py-6 sm:py-8 text-center animate-fade-in-up"
+    >
+      <div class="qwex-hero">
+        <h1 class="qwex-title text-lg sm:text-xl md:text-2xl font-semibold">Contact</h1>
+        <p class="text-sm sm:text-base opacity-80 mt-1">Let's connect and build something amazing</p>
+      </div>
+
+      <div class="qwex-card group relative overflow-hidden max-w-lg w-full mx-4 sm:mx-0">
+        <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+        <div class="relative z-10 p-3 sm:p-4 p-3 sm:p-4 md:p-5 space-y-2 sm:space-y-3">
+          <p class="group/item">
+            <a
+              class="qwex-link inline-flex items-center justify-center sm:justify-start gap-3 p-3 sm:p-4 min-h-[48px] w-full rounded-md border border-[var(--qwex-border)] hover:border-[var(--qwex-accent)] transition-all duration-200 group-hover/item:bg-[var(--qwex-accent)] group-hover/item:bg-opacity-5 active:scale-[0.98] text-xs sm:text-sm"
+              href="mailto:bjc9001@gmail.com"
+            >
+              <svg class="w-5 h-5 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M1.5 8.67v8.58a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3V8.67l-8.928 5.493a3 3 0 0 1-3.144 0L1.5 8.67Z"></path>
+                <path d="M22.5 6.908V6.75a3 3 0 0 0-3-3h-15a3 3 0 0 0-3 3v.158l9.714 5.978a1.5 1.5 0 0 0 1.572 0L22.5 6.908Z"></path>
+              </svg>
+              <span class="truncate">bjc9001@gmail.com</span>
+            </a>
+          </p>
+
+          <p class="group/item">
+            <a
+              class="qwex-link inline-flex items-center justify-center sm:justify-start gap-3 p-3 sm:p-4 min-h-[48px] w-full rounded-md border border-[var(--qwex-border)] hover:border-[var(--qwex-accent-2)] transition-all duration-200 group-hover/item:bg-[var(--qwex-accent-2)] group-hover/item:bg-opacity-5 active:scale-[0.98] text-xs sm:text-sm"
+              href="https://www.linkedin.com/in/bchurchill23/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn Profile (opens in new tab)"
+            >
+              <svg class="w-5 h-5 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+                <path d="M100.28 448H7.4V148.9h92.88zm-46.44-338A53.79 53.79 0 010 56a53.79 53.79 0 0153.84-53.8A53.79 53.79 0 01107.68 56a53.79 53.79 0 01-53.84 53.7zM447.9 448h-92.6V302.4c0-34.7-12.7-58.4-44.5-58.4-24.2 0-38.5 16.2-44.8 31.9-2.3 5.5-2.8 13.1-2.8 20.8V448h-92.8s1.2-236.2 0-261.1h92.8V224c12.3-18.8 34.3-45.7 83.5-45.7 61 0 106.7 39.8 106.7 125.2V448z"></path>
+              </svg>
+              <span>LinkedIn Profile</span>
+            </a>
+          </p>
+
+          <p class="group/item">
+            <a
+              class="qwex-btn inline-flex items-center justify-center gap-3 min-h-[48px] w-full sm:w-auto px-5 py-3 group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200 active:scale-[0.98] text-xs sm:text-sm"
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download Resume PDF (opens in new tab)"
+            >
+              Resume (PDF)
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+    </div>
   </body>
 </html>
