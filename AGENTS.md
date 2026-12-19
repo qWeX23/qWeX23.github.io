@@ -3,96 +3,36 @@
 This file guides agentic contributors in this repo.
 
 ## Repository layout
-- `app/` Vite + React + Tailwind source.
+- `site/` static HTML/CSS/JS site published to GitHub Pages.
+- `scripts/verify-site.py` validates the deployable site.
 - `.github/workflows/` CI and deploy workflows.
 - `CNAME` GitHub Pages custom domain.
 
-## Working directory
-- Run all node commands from `app/`.
-- Node version in CI: 20.
+## Working files
+- Edit site files under `site/`.
+- Entry HTML: `site/index.html`.
+- Styles: `site/styles.css` (precompiled Tailwind CSS; edit carefully or regenerate from source classes).
+- Behavior: `site/app.js` (mobile menu and blog post toggles).
+- Static assets: `site/headshot.JPG`, `site/qwexlogo.png`, `site/resume.pdf`.
 
-## Install
-- `cd app`
-- `npm install`
+## Preview
+- `python3 -m http.server 4174 --directory site`
+- Open `http://localhost:4174/`.
 
-## Dev server
-- `npm run dev`
-- Default Vite host/port.
-
-## Build
-- `npm run build`
-- Output in `app/dist/`.
-
-## Preview production build
-- `npm run preview`
-
-## Lint
-- `npm run lint`
-- Uses `app/eslint.config.js`.
-
-## Tests
-- No test runner is configured.
-- There is no `npm test` script.
-- Single test execution: not applicable.
-- If you add tests, document the new command here.
+## Verify
+- `python3 scripts/verify-site.py`
+- Checks required files, CNAME, local assets, anchors, and required section ids.
 
 ## CI / CD
 - CI runs in `.github/workflows/ci.yml`.
-- Steps: `npm ci`, `npm run lint`, `npm run build`.
-- Deploy workflow builds and publishes `app/dist`.
+- Deploy workflow in `.github/workflows/deploy.yml` verifies `site/` and publishes it to `gh-pages`.
+- GitHub Pages serves `gh-pages` at `https://qwex.co/`.
 
 ## Code style overview
-- React 19 with JSX, function components, and hooks.
-- JavaScript only (no TypeScript).
-- PropTypes are used for public component props.
-- Prefer small, focused components with clear props.
-- Keep UI state in component state; lift only when needed.
-- Tailwind utility classes are the primary styling method.
-
-## Imports
-- Group imports: external packages first, then local modules.
-- Use relative imports within `app/src`.
-- Use default exports for components.
-- Keep `import` order stable within a file.
-
-## Formatting
-- Indentation: 2 spaces.
-- Most `app/src` files use double quotes and semicolons.
-- Some tooling files use single quotes and no semicolons.
-- Match existing style in the file you edit.
-- Keep JSX props aligned and readable.
-
-## Naming
-- Component files use PascalCase: `Card.jsx`.
-- Component functions use PascalCase.
-- Local variables use camelCase.
-- Constants use `const` and uppercase only for invariants.
-
-## Types and props
-- Use PropTypes at the bottom of the file.
-- Mark required props with `isRequired`.
-- Prefer simple primitive prop types when possible.
-
-## Error handling
-- Use `try/catch` around async UI flows.
-- Provide a user-visible fallback message on failure.
-- Avoid throwing in render paths.
-
-## State and effects
-- Keep effect dependencies accurate and minimal.
-- Clean up event listeners and side effects.
-- Avoid unnecessary global DOM changes.
-
-## Styling and CSS
-- Tailwind classes live in `className` strings.
-- Prefer existing CSS variables in `app/src/index.css`.
-- Avoid inline styles unless required for dynamic values.
-- Animations are handled via classes in CSS.
-
-## Content and data
-- Static content lives in component files.
-- Blog posts are Markdown in `app/src/posts/`.
-- `import.meta.glob` is used to load posts.
+- Plain semantic HTML, hand-edited CSS, and vanilla JavaScript (IIFE, double quotes).
+- No Node build step, no npm dependencies, no framework.
+- Keep class names used by `site/styles.css` intact.
+- Blog posts are pre-rendered HTML inside `<template data-post="...">` elements and toggled from buttons with `data-post`.
 
 ## Accessibility
 - Include `aria-*` when needed for interactive elements.
@@ -100,51 +40,14 @@ This file guides agentic contributors in this repo.
 - Use `rel="noopener noreferrer"` for new tabs.
 
 ## Deployment notes
-- GitHub Pages uses `CNAME` and `app/dist`.
-- Vite base is `/` for the custom domain.
+- GitHub Pages uses `CNAME` and the `gh-pages` branch.
+- All asset paths are root-relative (`/styles.css`, `/headshot.JPG`, etc.) for the custom domain.
+- The deploy workflow requires `contents: write` permission.
 
-## Cursor / Copilot rules
-- No `.cursor/rules`, `.cursorrules`, or Copilot instructions found.
-- If new rules are added, mirror them here.
-
-## Agent workflow
-- Read `README.md` and `app/package.json` first.
-- Prefer edits that keep the UI consistent with existing sections.
-- Avoid introducing new frameworks or build tools.
-- Keep changes scoped to `app/` unless instructed.
-
-## Suggested quick checks
-- Run `npm run lint` after code edits.
-- Run `npm run build` before deploying.
-
-## File references
-- Entry: `app/src/main.jsx`.
-- App shell: `app/src/App.jsx`.
-- Pages: `app/src/pages/*`.
-- Shared components: `app/src/components/*`.
-- Global styles: `app/src/index.css`.
-
-## Known gaps
-- No automated tests.
-- No formatter configured (Prettier not present).
-
-## When adding new files
-- Use `.jsx` for React components.
-- Export a default component.
-- Add PropTypes if the component accepts props.
-- Keep file location consistent with current structure.
-
-## When editing existing files
-- Preserve the component API unless asked to change it.
-- Keep class names consistent with existing naming.
-- Follow the same quote and semicolon style in the file.
-
-## Misc
-- `npm run deploy` uses `gh-pages` and expects `app/dist`.
-- `npm run predeploy` runs `npm run build`.
+## Content and data
+- Project cards, bio, contact links, and blog entries are static content in `site/index.html`.
+- Keep copy consistent with existing sections.
 
 ## Contact
 - Project owner: Benjamin Churchill.
 - Website: https://qwex.co
-
-## End

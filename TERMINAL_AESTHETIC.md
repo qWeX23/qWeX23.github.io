@@ -41,10 +41,10 @@ Compact, old‑web, monospace terminal vibe: dense layout, minimal padding, high
 
 ## What stays the same
 - Existing content, sections, and navigation structure.
-- React component structure; changes are styling + light layout tweaks.
+- Existing page structure; changes are styling + light layout tweaks.
 
 ## Libraries
-- No new libraries required. Tailwind + existing CSS are sufficient to reach the terminal look and responsive goals.
+- No new libraries required. The existing CSS is sufficient to reach the terminal look and responsive goals.
 - If we choose a custom monospace font, we can load it via standard webfont link or a local asset, no framework change.
 
 ## Open questions for you
