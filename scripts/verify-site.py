@@ -18,11 +18,11 @@ REQUIRED_FILES = [
     "app.js",
     "CNAME",
     "qwexlogo.png",
-    "headshot.JPG",
+    "headshot.jpg",
     "resume.pdf",
 ]
 
-REQUIRED_SECTION_IDS = {"intro", "projects", "blog", "about", "contact"}
+REQUIRED_SECTION_IDS = {"intro", "experience", "projects", "blog", "about", "contact"}
 
 
 class SiteParser(HTMLParser):

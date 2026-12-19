@@ -13,7 +13,7 @@ This file guides agentic contributors in this repo.
 - Entry HTML: `site/index.html`.
 - Styles: `site/styles.css` (precompiled Tailwind CSS; edit carefully or regenerate from source classes).
 - Behavior: `site/app.js` (mobile menu and blog post toggles).
-- Static assets: `site/headshot.JPG`, `site/qwexlogo.png`, `site/resume.pdf`.
+- Static assets: `site/headshot.jpg`, `site/qwexlogo.png`, `site/resume.pdf`.
 
 ## Preview
 - `python3 -m http.server 4174 --directory site`
@@ -41,7 +41,7 @@ This file guides agentic contributors in this repo.
 
 ## Deployment notes
 - GitHub Pages uses `CNAME` and the `gh-pages` branch.
-- All asset paths are root-relative (`/styles.css`, `/headshot.JPG`, etc.) for the custom domain.
+- All asset paths are root-relative (`/styles.css`, `/headshot.jpg`, etc.) for the custom domain.
 - The deploy workflow requires `contents: write` permission.
 
 ## Content and data
