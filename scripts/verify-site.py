@@ -99,7 +99,10 @@ def main() -> int:
 
         for ref in parser.local_refs:
             rel = ref.lstrip("/")
-            if not (SITE / rel).is_file():
+            candidate = SITE / rel
+            if rel == "" or rel.endswith("/"):
+                candidate = candidate / "index.html"
+            if not candidate.is_file():
                 errors.append(f"Referenced local file not found: {ref}")
 
         if "/styles.css" not in parser.stylesheets:

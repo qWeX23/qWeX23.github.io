@@ -5,6 +5,7 @@ Personal portfolio website for Benjamin Churchill, deployed at [qwex.co](https:/
 ## Repository Structure
 
 - `/site` - Static HTML, CSS, and JavaScript site published to GitHub Pages
+- `/site/star-map` - Standalone 3D Star Map page (vendored Three.js, local fonts, and plain-HTML text fallback) served at `/star-map/`
 - `/scripts/verify-site.py` - Validates the static site before deploy
 - `/.github/workflows` - CI/CD pipelines for verification and deployment
 - `/CNAME` - Custom domain configuration for GitHub Pages

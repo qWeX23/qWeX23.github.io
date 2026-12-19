@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/star-map/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050806" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="stylesheet" href="/star-map/star-map.css?v=ad998e0b" />
+    <title>Ben Churchill — Star Map | Senior Backend Engineer</title>
+    <meta name="description" content="Explore Benjamin Churchill's engineering career as an interactive 3D star map: project galaxies, career constellations, and an experience solar system. Senior backend engineer with 10+ years in healthcare payments, claims, and clinical-data systems." />
+    <link rel="canonical" href="https://qwex.co/star-map/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://qwex.co/star-map/" />
+    <meta property="og:title" content="Ben Churchill — Star Map | Senior Backend Engineer" />
+    <meta property="og:description" content="An interactive 3D map of Benjamin Churchill's engineering career: projects as galaxies, career themes as constellations, work experience as a solar system." />
+    <meta property="og:image" content="https://qwex.co/qwexlogo.png" />
+    <noscript>
+      <style>
+        .starmap-stage { display: none; }
+      </style>
+    </noscript>
+  </head>
+  <body class="sm-body">
+    <a class="skip-link" href="#static-summary">Skip to text version</a>
+
+    <header class="sm-header">
+      <a class="sm-brand" href="/star-map/" aria-label="Ben Churchill Star Map home">
+        <span class="sm-brand-prompt" aria-hidden="true">&gt;</span>
+        <span class="sm-brand-name">BEN CHURCHILL</span>
+        <span class="sm-brand-sub">// STAR MAP</span>
+      </a>
+      <nav class="sm-beacons" aria-label="Resume and contact beacons">
+        <a class="beacon beacon-resume" href="/resume.pdf?v=ae195b13" target="_blank" rel="noopener noreferrer" aria-label="Resume PDF (opens in new tab)">
+          <span class="beacon-dot" aria-hidden="true"></span>Resume
+        </a>
+        <a class="beacon" href="https://github.com/qWeX23" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">
+          <span class="beacon-dot" aria-hidden="true"></span>GitHub
+        </a>
+        <a class="beacon" href="https://www.linkedin.com/in/bchurchill23/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">
+          <span class="beacon-dot" aria-hidden="true"></span>LinkedIn
+        </a>
+        <a class="beacon" href="mailto:bjc9001@gmail.com" aria-label="Email Ben Churchill">
+          <span class="beacon-dot" aria-hidden="true"></span>Email
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="starmap-stage" id="starmap" aria-label="Interactive 3D Star Map">
+        <div class="scene" id="scene">
+          <canvas id="star-canvas" class="star-canvas" aria-label="3D star map with project galaxies, stars, and an experience solar system"></canvas>
+          <div class="scene-vignette" aria-hidden="true"></div>
+
+          <div class="intro-card" id="overview-intro">
+            <p class="kicker">STAR MAP // OVERVIEW</p>
+            <h1 class="sm-title">I am Benjamin Churchill</h1>
+            <p class="sm-positioning">Senior Backend Engineer — healthcare payments &amp; claims at scale · 10+ years · Java/Kotlin · Spring Boot · Postgres · AWS</p>
+          </div>
+
+          <div class="hud" id="hud">
+            <div class="hud-left">
+              <button type="button" id="hud-back" class="hud-btn hud-back" hidden>← Overview <kbd>Esc</kbd></button>
+              <span class="hud-crumb" id="hud-crumb">OVERVIEW</span>
+            </div>
+            <div class="hud-right">
+              <button type="button" id="panel-reopen" class="hud-btn" hidden>Info</button>
+              <a class="hud-btn" href="#static-summary">Text ↓</a>
+            </div>
+          </div>
+
+          <div class="labels" id="labels"></div>
+          <div class="hover-tip" id="hover-tip" hidden></div>
+
+          <aside class="panel" id="panel" aria-label="Details" hidden></aside>
+
+          <div class="constellation-bar" id="constellation-bar" role="group" aria-label="Career constellations"></div>
+          <div class="scene-hint" id="scene-hint">Drag to orbit · Scroll to zoom · Select a galaxy or planet</div>
+
+          <div class="loading" id="loading" role="status">Calibrating star map…</div>
+          <div class="webgl-fallback" id="webgl-fallback" hidden>
+            <p class="kicker">STAR MAP // TEXT MODE</p>
+            <h2>WebGL is unavailable in this browser</h2>
+            <p>The interactive 3D star map needs WebGL. The full resume content is available below as plain HTML.</p>
+            <a class="btn-link" href="#static-summary">Read the text version ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="static-summary" id="static-summary" aria-labelledby="summary-title">
+        <div class="summary-inner">
+          <div class="summary-head">
+            <p class="kicker">STAR MAP // TEXT VERSION</p>
+            <h2 id="summary-title">Benjamin Churchill — Resume Content</h2>
+            <p class="summary-note">The full content of the Star Map as plain, crawlable HTML. <a class="text-link" href="/">Open the standard resume page</a>.</p>
+          </div>
+
+          <section class="summary-section" id="summary-intro" aria-labelledby="summary-intro-title">
+            <h3 id="summary-intro-title">Intro</h3>
+            <p class="summary-lead">I am Benjamin Churchill</p>
+            <p>Senior Backend Engineer — healthcare payments &amp; claims at scale · 10+ years · Java/Kotlin · Spring Boot · Postgres · AWS</p>
+            <p class="summary-links">
+              <a href="/resume.pdf?v=ae195b13" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+              <a href="https://www.linkedin.com/in/bchurchill23/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/qWeX23" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="mailto:bjc9001@gmail.com">Email</a>
+              <span>Pensacola, FL</span>
+            </p>
+          </section>
+
+          <section class="summary-section" id="summary-experience" aria-labelledby="summary-experience-title">
+            <h3 id="summary-experience-title">Experience</h3>
+            <article class="summary-role">
+              <h4>Paytient <span>— Senior Software Engineer (Remote) · Mar 2024 – Present</span></h4>
+              <p>Backend systems for claims, billing, and member cost-share at a healthcare payments platform. Java/Kotlin on Spring Boot, Postgres, AWS ECS. Greenfield work from zero to production in a HIPAA-regulated, high-volume financial domain. Promoted from Software Engineer II.</p>
+            </article>
+            <article class="summary-role">
+              <h4>Myndshft <span>— Senior Software Engineer (Remote) · Nov 2023 – Feb 2024</span></h4>
+              <p>Healthcare workflow automation, including portal submission capabilities. Kotlin, Spring Boot, Postgres, Kubernetes, GCP; cross-functional technical planning.</p>
+            </article>
+            <article class="summary-role">
+              <h4>Cigna / MDLive <span>— Senior Software Engineer, Contract (Remote) · Mar – Nov 2023</span></h4>
+              <p>FHIR data-sync proof of concept between a legacy Rails monolith and a FHIR server. Go/Gin APIs, Kubernetes, HL7 FHIR appointment-booking integrations.</p>
+            </article>
+            <article class="summary-role">
+              <h4>JumpCloud <span>— Software Engineer (Remote) · Aug 2021 – Jan 2023</span></h4>
+              <p>Go CLIs and Terraform/CI templating that cut new microservice setup from months to days. CircleCI automation generating PRs across 50+ repositories. Developer office hours for an organization of roughly 400 engineers.</p>
+            </article>
+            <article class="summary-role">
+              <h4>ActiGraph <span>— Software Engineer (Pensacola, FL) · Apr 2018 – Aug 2021</span></h4>
+              <p>C#/Azure data-processing for clinical-trial wearables - terabytes of batch uploads across hundreds of studies. Defined SLIs and built job-monitoring dashboards for scaling and incident response.</p>
+            </article>
+            <article class="summary-role">
+              <h4>CGI <span>— Software Engineer / Consultant (Mobile, AL) · Apr 2016 – Apr 2018</span></h4>
+              <p>Enterprise software for insurance and healthcare clients. C# features and SQL/ETL workflows for EHR, billing, and financial reporting systems.</p>
+            </article>
+          </section>
+
+          <section class="summary-section" id="summary-projects" aria-labelledby="summary-projects-title">
+            <h3 id="summary-projects-title">Projects</h3>
+            <p>Side projects and open-source experiments - the day job is healthcare payments.</p>
+
+            <article class="summary-project">
+              <h4>The Chicken API</h4>
+              <p>Open-source, AI-driven data platform for chicken breeds and individual bird tracking - automated research agents that discover, filter, and publish validated breed data.</p>
+              <ul>
+                <li>Automated research agents that discover, filter, validate, and publish breed data</li>
+                <li>Individual bird identity records, not just static breed metadata</li>
+                <li>Kotlin / Spring Boot backend, designed as a public API</li>
+                <li>KOOG agent framework with Ollama as the LLM inference layer</li>
+                <li>Dockerized deployment on Render, fully open source</li>
+              </ul>
+              <p class="summary-links">
+                <a href="https://chickenapi.com" target="_blank" rel="noopener noreferrer">Visit The Chicken API</a>
+                <a href="https://github.com/qWeX23/chicken-api" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+              </p>
+            </article>
+
+            <article class="summary-project">
+              <h4>Valeria: Card Kingdoms Score Card</h4>
+              <p>Score tracker for Valeria: Card Kingdoms with Duke selection and live scoring.</p>
+              <ul>
+                <li>Duke selector with portrait art and rule-accurate scoring</li>
+                <li>Quick +/- counters for resources, monsters, and domain points</li>
+                <li>Live total score updates for endgame scoring</li>
+                <li>Built for fast tabletop use on mobile</li>
+                <li>React (Create React App) frontend</li>
+                <li>Custom Duke scoring engine</li>
+                <li>Asset-driven UI with game artwork</li>
+                <li>Deployed on GitHub Pages</li>
+              </ul>
+              <p class="summary-links">
+                <a href="https://qwex.co/symmetrical-robot/" target="_blank" rel="noopener noreferrer">Visit Valeria Score Card</a>
+                <a href="https://github.com/qWeX23/symmetrical-robot" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+              </p>
+            </article>
+
+            <article class="summary-project">
+              <h4>Tanks</h4>
+              <p>A command center for running AI-driven tank battles.</p>
+              <ul>
+                <li>Configure Red/Blue commanders with scripted archetypes or LLM-driven strategies</li>
+                <li>Live battle runs with manual and AI control options</li>
+                <li>Battle history with detailed match records</li>
+                <li>Strategy guide with unit roles, tactics, and balance tables</li>
+                <li>HTML5 canvas single-page battle view with custom multi-layer rendering</li>
+                <li>Server-rendered pages for setup, guide, and history</li>
+                <li>TypeScript engine and API running on Bun</li>
+                <li>LLM-driven commanders via Ollama</li>
+                <li>SQLite for battle storage</li>
+                <li>Self-hosted behind Cloudflare Tunnel</li>
+              </ul>
+              <p class="summary-links">
+                <a href="https://tanks.qwex.co/" target="_blank" rel="noopener noreferrer">Visit Tanks</a>
+              </p>
+            </article>
+
+            <article class="summary-project">
+              <h4>Music Link Swap</h4>
+              <p>Convert music links between streaming services.</p>
+              <ul>
+                <li>Dead simple app to swap between Spotify and Apple Music</li>
+                <li>Convert links from service to service quickly and easily</li>
+                <li>Clean, shareable URLs for sending to friends</li>
+                <li>Go backend API serving HTML and JSON</li>
+                <li>HTMX frontend for partial page updates</li>
+                <li>Custom Spotify/Apple Music link resolver</li>
+                <li>Self-hosted behind Cloudflare Tunnel</li>
+              </ul>
+              <p class="summary-links">
+                <a href="https://music-link-swap.qwex.co/" target="_blank" rel="noopener noreferrer">Visit Music Link Swap</a>
+              </p>
+            </article>
+          </section>
+
+          <section class="summary-section" id="summary-about" aria-labelledby="summary-about-title">
+            <h3 id="summary-about-title">About</h3>
+            <p>Senior backend engineer with 10+ years building and operating healthcare payments, claims, and clinical-data systems - from greenfield services to regulated, high-volume billing platforms. Java/Kotlin on Spring Boot, Postgres, AWS.</p>
+            <p>New father, builder, and lifelong tinkerer - when I am not coding you will find me in the garden or at the board game table.</p>
+            <p class="summary-tags">coding • gardening • board games</p>
+          </section>
+
+          <section class="summary-section" id="summary-contact" aria-labelledby="summary-contact-title">
+            <h3 id="summary-contact-title">Contact</h3>
+            <p>Let's connect and build something amazing</p>
+            <p class="summary-links">
+              <a href="mailto:bjc9001@gmail.com">bjc9001@gmail.com</a>
+              <a href="https://www.linkedin.com/in/bchurchill23/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+              <a href="https://github.com/qWeX23" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+              <a href="/resume.pdf?v=ae195b13" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+            </p>
+          </section>
+
+          <p class="summary-footer"><a class="text-link" href="/">← Standard resume page</a> · <a class="text-link" href="#starmap">Back to Star Map ↑</a></p>
+        </div>
+      </section>
+    </main>
+
+    <div id="announcer" class="sr-only" aria-live="polite"></div>
+
+    <script src="/star-map/vendor/three.min.js?v=42b01aa7"></script>
+    <script src="/star-map/star-map.js?v=82260a43"></script>
+  </body>
+</html>
