@@ -22,7 +22,7 @@ REQUIRED_FILES = [
     "resume.pdf",
 ]
 
-REQUIRED_SECTION_IDS = {"intro", "experience", "projects", "blog", "about", "contact"}
+REQUIRED_SECTION_IDS = {"intro", "experience", "projects", "about", "contact"}
 
 
 class SiteParser(HTMLParser):

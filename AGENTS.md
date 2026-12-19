@@ -12,7 +12,7 @@ This file guides agentic contributors in this repo.
 - Edit site files under `site/`.
 - Entry HTML: `site/index.html`.
 - Styles: `site/styles.css` (precompiled Tailwind CSS; edit carefully or regenerate from source classes).
-- Behavior: `site/app.js` (mobile menu and blog post toggles).
+- Behavior: `site/app.js` (mobile menu toggle).
 - Static assets: `site/headshot.jpg`, `site/qwexlogo.png`, `site/resume.pdf`.
 
 ## Preview
@@ -32,7 +32,6 @@ This file guides agentic contributors in this repo.
 - Plain semantic HTML, hand-edited CSS, and vanilla JavaScript (IIFE, double quotes).
 - No Node build step, no npm dependencies, no framework.
 - Keep class names used by `site/styles.css` intact.
-- Blog posts are pre-rendered HTML inside `<template data-post="...">` elements and toggled from buttons with `data-post`.
 
 ## Accessibility
 - Include `aria-*` when needed for interactive elements.
@@ -45,7 +44,7 @@ This file guides agentic contributors in this repo.
 - The deploy workflow requires `contents: write` permission.
 
 ## Content and data
-- Project cards, bio, contact links, and blog entries are static content in `site/index.html`.
+- Project cards, experience, bio, and contact links are static content in `site/index.html`.
 - Keep copy consistent with existing sections.
 
 ## Contact

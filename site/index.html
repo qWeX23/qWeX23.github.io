@@ -16,7 +16,7 @@
     <meta property="og:title" content="Ben Churchill - Senior Backend Engineer | Healthcare Payments" />
     <meta property="og:description" content="Senior backend engineer with 10+ years building and operating healthcare payments, claims, and clinical-data systems. Java/Kotlin on Spring Boot, Postgres, AWS." />
     <meta property="og:image" content="https://qwex.co/qwexlogo.png" />
-    <script defer src="/app.js?v=68c2b31f"></script>
+    <script defer src="/app.js?v=75650b94"></script>
   </head>
   <body>
     <div id="root">
@@ -25,7 +25,6 @@
         <li><a href="#intro">Intro</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#blog">Blog</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -53,9 +52,8 @@
           <li style="animation-delay: 0ms"><a href="#intro">Intro</a></li>
           <li style="animation-delay: 50ms"><a href="#experience">Experience</a></li>
           <li style="animation-delay: 100ms"><a href="#projects">Projects</a></li>
-          <li style="animation-delay: 150ms"><a href="#blog">Blog</a></li>
-          <li style="animation-delay: 200ms"><a href="#about">About</a></li>
-          <li style="animation-delay: 250ms"><a href="#contact">Contact</a></li>
+          <li style="animation-delay: 150ms"><a href="#about">About</a></li>
+          <li style="animation-delay: 200ms"><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </nav>
@@ -299,81 +297,6 @@
           </div>
         </div>
       </div>
-    </section>
-
-    <section
-      id="blog"
-      class="flex flex-col items-center justify-start gap-4 sm:gap-5 px-4 py-6 sm:py-8 text-center animate-fade-in-up"
-    >
-      <div class="qwex-hero">
-        <h1 class="qwex-title text-lg sm:text-xl md:text-2xl font-semibold">Blog</h1>
-        <p class="text-sm sm:text-base opacity-80 mt-1">Thoughts and insights</p>
-      </div>
-
-      <div class="qwex-card group relative overflow-hidden max-w-2xl w-full mx-4 sm:mx-0">
-        <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
-        <div class="relative z-10 p-3 sm:p-4">
-          <ul class="flex flex-col gap-2 sm:gap-3">
-            <li>
-              <button
-                type="button"
-                class="qwex-btn group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200 inline-flex items-center gap-2 text-xs sm:text-sm min-h-[44px] px-3 py-2 active:scale-95"
-                data-post="designing-the-loop.md"
-                style="animation-delay: 0ms"
-              >
-                <span class="truncate">designing-the-loop.md</span>
-                <span class="text-xs ml-1" data-close-label hidden>[close]</span>
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="qwex-btn group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200 inline-flex items-center gap-2 text-xs sm:text-sm min-h-[44px] px-3 py-2 active:scale-95"
-                data-post="a-balance-is-not-a-payment-due.md"
-                style="animation-delay: 100ms"
-              >
-                <span class="truncate">a-balance-is-not-a-payment-due.md</span>
-                <span class="text-xs ml-1" data-close-label hidden>[close]</span>
-              </button>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <article
-        id="blog-article"
-        class="qwex-card mt-2 sm:mt-3 text-left opacity-0 max-w-4xl w-full mx-4 sm:mx-0 relative p-3 sm:p-4"
-        hidden
-      >
-        <button
-          type="button"
-          id="blog-close"
-          class="absolute top-2 right-2 sm:top-4 sm:right-4 text-[var(--qwex-muted)] hover:text-[var(--qwex-accent)] transition-colors duration-200 p-2 min-w-[44px] min-h-[44px] flex items-center justify-center hover:bg-[var(--qwex-border)] rounded-lg active:scale-95"
-          aria-label="Close post"
-        >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-          </svg>
-        </button>
-        <div id="blog-content" class="prose prose-invert max-w-none pr-10 sm:pr-12 text-xs sm:text-sm"></div>
-      </article>
-
-      <template data-post="designing-the-loop.md"><h1>Designing the loop: how I hand work to an agent</h1>
-<p>Most of the leverage in working with a coding agent is not in the prompt. It is in the loop around the prompt: how a task is scoped, what context travels with it, what "done" means, and how a failed attempt becomes input to the next one.</p>
-<h2>Scope the handoff</h2>
-<p>A good handoff looks like a small spec: the goal, the constraints that are non-negotiable, the files or surfaces in play, and the checks that decide whether the work is finished. Vague goals produce plausible-looking diffs. Narrow goals produce reviewable ones.</p>
-<h2>Make review part of the loop</h2>
-<p>I treat agent output like a pull request from a fast contributor with no memory of yesterday. Every change gets read, checked, and tested before it moves on. Review is not a final gate; it is the feedback signal that keeps the next iteration honest.</p>
-<h2>Let failure teach the harness</h2>
-<p>When something breaks twice, the fix is rarely "try harder". It is usually missing context, an ambiguous constraint, or a check that should have been automated. I move that lesson into the harness - a clearer contract, a tighter scope, a test that reproduces the miss - so the same failure is harder to repeat.</p>
-<p>The loop is the product. Better models help, but a clear handoff, a reviewable diff, and a useful failure signal do most of the work.</p></template>
-      <template data-post="a-balance-is-not-a-payment-due.md"><h1>A balance is not a payment due</h1>
-<p>A balance is an accounting quantity: what remains after charges and payments have been applied. An amount due is a billing instruction: what should be collected on this statement, on this date, under this plan's rules. Sometimes the numbers are equal. They are not the same object.</p>
-<h2>Why the distinction matters</h2>
-<p>Billing systems are full of state: claims, adjustments, deductions, plan rules, grace periods, and payment history. A balance answers "where does this account stand?" An amount due answers "what are we asking for now?" Conflating them works in the simple cases and creates subtle bugs everywhere else.</p>
-<h2>The bugs that follow</h2>
-<p>When one field serves both jobs, corrections can turn into unexpected charges, timing rules get overwritten by the latest total, and a zero balance can look like nothing is owed when a new statement is due. The fix is boring and reliable: model the two concepts separately, derive each from its own inputs, and test the boundaries between them.</p>
-<p>In healthcare billing, correctness is not a rounding detail. Naming the objects clearly is the first step toward keeping them correct.</p></template>
     </section>
 
     <section
