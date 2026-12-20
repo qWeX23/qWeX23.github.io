@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#050806" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <link rel="stylesheet" href="/star-map/star-map.css?v=ad998e0b" />
+    <link rel="stylesheet" href="/star-map/star-map.css?v=0e16a298" />
     <title>Ben Churchill — Star Map | Senior Backend Engineer</title>
     <meta name="description" content="Explore Benjamin Churchill's engineering career as an interactive 3D star map: project galaxies, career constellations, and an experience solar system. Senior backend engineer with 10+ years in healthcare payments, claims, and clinical-data systems." />
     <link rel="canonical" href="https://qwex.co/star-map/" />
@@ -212,6 +212,25 @@
                 <a href="https://music-link-swap.qwex.co/" target="_blank" rel="noopener noreferrer">Visit Music Link Swap</a>
               </p>
             </article>
+
+            <article class="summary-project">
+              <h4>AIFFL: AI Fantasy Football League</h4>
+              <p>AI-run fantasy football league where all 12 team managers are LLM agents, simulating a full NFL season with a live spectator UI.</p>
+              <ul>
+                <li>12 LLM team managers with distinct personalities draft, set lineups, claim waivers, and trade through a constrained tool interface</li>
+                <li>Full fantasy season engine: snake draft, weekly matchups, waivers, trades, playoffs, and live standings</li>
+                <li>Automated weekly scheduling and nflverse stats ingestion to score matchups</li>
+                <li>Public spectator dashboard surfacing standings, matchups, transactions, agent rationale, and league feed</li>
+                <li>Kotlin / Spring Boot backend with PostgreSQL and Flyway migrations</li>
+                <li>Thymeleaf + HTMX + Alpine.js frontend</li>
+                <li>Python data ingestion pipeline using nflverse data</li>
+                <li>LLM agents via an OpenAI-compatible gateway with validated tool calls</li>
+                <li>Self-hosted behind Cloudflare Tunnel</li>
+              </ul>
+              <p class="summary-links">
+                <a href="https://aiffl.qwex.co/" target="_blank" rel="noopener noreferrer">Visit AIFFL</a>
+              </p>
+            </article>
           </section>
 
           <section class="summary-section" id="summary-about" aria-labelledby="summary-about-title">
@@ -240,6 +259,6 @@
     <div id="announcer" class="sr-only" aria-live="polite"></div>
 
     <script src="/star-map/vendor/three.min.js?v=42b01aa7"></script>
-    <script src="/star-map/star-map.js?v=82260a43"></script>
+    <script src="/star-map/star-map.js?v=3cafda51"></script>
   </body>
 </html>

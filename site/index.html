@@ -299,6 +299,47 @@
             </div>
           </div>
         </div>
+        <!-- AIFFL -->
+        <div class="qwex-card group relative overflow-hidden w-full max-w-md" style="animation-delay: 400ms">
+          <div class="absolute inset-0 bg-gradient-to-r from-[var(--qwex-accent)] to-[var(--qwex-accent-2)] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+          <div class="relative z-10 p-3 sm:p-4 p-1 sm:p-2">
+            <h2 class="text-base sm:text-lg font-semibold mb-2 group-hover:text-[var(--qwex-accent)] transition-colors duration-200">
+              AIFFL: AI Fantasy Football League
+            </h2>
+            <p class="text-[var(--qwex-muted)] mb-3 sm:mb-4 text-xs sm:text-sm text-left">
+              AI-run fantasy football league where all 12 team managers are LLM agents, simulating a full NFL season with a live spectator UI.
+            </p>
+            <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5 mb-3 sm:mb-5 text-left">
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>12 LLM team managers with distinct personalities draft, set lineups, claim waivers, and trade through a constrained tool interface</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Full fantasy season engine: snake draft, weekly matchups, waivers, trades, playoffs, and live standings</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Automated weekly scheduling and nflverse stats ingestion to score matchups</span></li>
+              <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent)]">•</span><span>Public spectator dashboard surfacing standings, matchups, transactions, agent rationale, and league feed</span></li>
+            </ul>
+            <div class="mb-3 sm:mb-4 text-left border-t border-[var(--qwex-border)] pt-3 sm:pt-4">
+              <p class="text-[0.65rem] sm:text-[0.7rem] uppercase tracking-[0.2em] text-[var(--qwex-muted)] mb-2">
+                Implementation
+              </p>
+              <ul class="text-[var(--qwex-muted)] text-xs sm:text-sm space-y-1 sm:space-y-1.5">
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Kotlin / Spring Boot backend with PostgreSQL and Flyway migrations</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Thymeleaf + HTMX + Alpine.js frontend</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Python data ingestion pipeline using nflverse data</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>LLM agents via an OpenAI-compatible gateway with validated tool calls</span></li>
+                <li class="flex gap-2"><span aria-hidden="true" class="text-[var(--qwex-accent-2)]">•</span><span>Self-hosted behind Cloudflare Tunnel</span></li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+              <a
+                href="https://aiffl.qwex.co/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit AIFFL website (opens in new tab)"
+                class="qwex-btn inline-flex items-center gap-2 text-xs sm:text-sm px-3 py-2 min-h-[44px] group-hover:shadow-[var(--qwex-shadow-glow)] transition-all duration-200"
+              >
+                VISIT
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
