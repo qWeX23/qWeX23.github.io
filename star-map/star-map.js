@@ -313,6 +313,82 @@
           tags: ["reliability-observability"]
         }
       ]
+    },
+    {
+      id: "aiffl",
+      name: "AIFFL: AI Fantasy Football League",
+      mobileName: "AIFFL",
+      color: "#c084fc",
+      color2: "#6366f1",
+      shape: "ripple",
+      seed: 6.0,
+      spinSpeed: 0.052,
+      tilt: { x: 0.3, y: -0.22, z: 0.14 },
+      description:
+        "AI-run fantasy football league where all 12 team managers are LLM agents, simulating a full NFL season with a live spectator UI.",
+      links: [
+        {
+          label: "VISIT",
+          href: "https://aiffl.qwex.co/",
+          aria: "Visit AIFFL website (opens in new tab)"
+        }
+      ],
+      stars: [
+        {
+          id: "aiffl-1",
+          text: "12 LLM team managers with distinct personalities draft, set lineups, claim waivers, and trade through a constrained tool interface",
+          weight: 1.2,
+          tags: ["ai-assisted-delivery", "greenfield-to-production"]
+        },
+        {
+          id: "aiffl-2",
+          text: "Full fantasy season engine: snake draft, weekly matchups, waivers, trades, playoffs, and live standings",
+          weight: 1.1,
+          tags: ["greenfield-to-production", "reliability-observability"]
+        },
+        {
+          id: "aiffl-3",
+          text: "Automated weekly scheduling and nflverse stats ingestion to score matchups",
+          weight: 1.0,
+          tags: ["reliability-observability"]
+        },
+        {
+          id: "aiffl-4",
+          text: "Public spectator dashboard surfacing standings, matchups, transactions, agent rationale, and league feed",
+          weight: 1.05,
+          tags: ["ai-assisted-delivery", "greenfield-to-production"]
+        },
+        {
+          id: "aiffl-5",
+          text: "Kotlin / Spring Boot backend with PostgreSQL and Flyway migrations",
+          weight: 0.95,
+          tags: ["greenfield-to-production", "reliability-observability"]
+        },
+        {
+          id: "aiffl-6",
+          text: "Thymeleaf + HTMX + Alpine.js frontend",
+          weight: 0.85,
+          tags: ["greenfield-to-production"]
+        },
+        {
+          id: "aiffl-7",
+          text: "Python data ingestion pipeline using nflverse data",
+          weight: 0.9,
+          tags: ["reliability-observability"]
+        },
+        {
+          id: "aiffl-8",
+          text: "LLM agents via an OpenAI-compatible gateway with validated tool calls",
+          weight: 1.0,
+          tags: ["ai-assisted-delivery"]
+        },
+        {
+          id: "aiffl-9",
+          text: "Self-hosted behind Cloudflare Tunnel",
+          weight: 0.85,
+          tags: ["reliability-observability"]
+        }
+      ]
     }
   ];
 
@@ -416,7 +492,7 @@
       name: "Greenfield \u2192 Production",
       color: "#5eea7a",
       description: "Shipping greenfield systems from zero to production.",
-      nodes: ["exp-paytient", "chicken-1", "tanks-2", "music-1", "valeria-4"]
+      nodes: ["exp-paytient", "chicken-1", "tanks-2", "aiffl-2", "music-1", "valeria-4"]
     },
     {
       id: "reliability-observability",
@@ -424,7 +500,7 @@
       name: "Reliability & Observability",
       color: "#38bdf8",
       description: "Operating, observing, and keeping systems dependable.",
-      nodes: ["valeria-8", "chicken-5", "exp-actigraph", "tanks-10", "music-7"]
+      nodes: ["valeria-8", "chicken-5", "exp-actigraph", "aiffl-7", "tanks-10", "music-7"]
     },
     {
       id: "ai-assisted-delivery",
@@ -432,7 +508,7 @@
       name: "AI-Assisted Delivery",
       color: "#f472b6",
       description: "Building with LLM-driven agents and commanders.",
-      nodes: ["chicken-1", "chicken-4", "tanks-1", "tanks-8"]
+      nodes: ["chicken-1", "chicken-4", "aiffl-1", "aiffl-8", "tanks-1", "tanks-8"]
     },
     {
       id: "healthcare-payments",
@@ -446,17 +522,20 @@
 
   var LAYOUT_DESKTOP = {
     mobile: false,
+    compact: false,
+    galaxyScale: 1,
     galaxies: {
       chicken: [-6.2, 2.0, 0.2],
       valeria: [-2.7, -2.1, 0.8],
       tanks: [2.7, -2.1, -0.4],
-      music: [6.2, 1.8, 0.4]
+      music: [6.2, 1.8, 0.4],
+      aiffl: [0, -3.8, 0.25]
     },
     experience: [0, 4.05, -1.1],
     experienceScale: 0.82,
-    overviewTarget: [0, 0.8, 0],
-    overviewHalfWidth: 11.6,
-    overviewMinRadius: 16.2,
+    overviewTarget: [0, 0.2, 0],
+    overviewHalfWidth: 11.8,
+    overviewMinRadius: 17.2,
     focusGalaxyRadius: 4.4,
     focusExperienceRadius: 6.2,
     panelShiftX: 0.72,
@@ -465,19 +544,44 @@
 
   var LAYOUT_MOBILE = {
     mobile: true,
+    compact: false,
+    galaxyScale: 1,
     galaxies: {
       chicken: [-2.25, 2.5, 0],
       valeria: [-2.25, -0.4, 0.4],
       tanks: [2.25, -0.4, -0.3],
-      music: [2.25, 2.5, 0.2]
+      music: [2.25, 2.5, 0.2],
+      aiffl: [0, -3.05, 0.2]
     },
-    experience: [0, 5.6, -0.8],
+    experience: [0, 5.25, -0.8],
     experienceScale: 0.5,
-    overviewTarget: [0, 2.4, 0],
+    overviewTarget: [0, 1.5, 0],
     overviewHalfWidth: 4.4,
     overviewMinRadius: 18.5,
     focusGalaxyRadius: 6.3,
     focusExperienceRadius: 8.4,
+    panelShiftX: 0,
+    panelShiftY: 1.1
+  };
+
+  var LAYOUT_MOBILE_COMPACT = {
+    mobile: true,
+    compact: true,
+    galaxyScale: 0.72,
+    galaxies: {
+      chicken: [-2.45, 2.05, 0],
+      valeria: [-2.45, -0.95, 0.4],
+      tanks: [2.45, -0.95, -0.3],
+      music: [2.45, 2.05, 0.2],
+      aiffl: [0, -3.9, 0.2]
+    },
+    experience: [0, 4.55, -0.8],
+    experienceScale: 0.4,
+    overviewTarget: [0, 1.25, 0],
+    overviewHalfWidth: 4.4,
+    overviewMinRadius: 21.5,
+    focusGalaxyRadius: 5.6,
+    focusExperienceRadius: 7.6,
     panelShiftX: 0,
     panelShiftY: 1.1
   };
@@ -839,6 +943,27 @@
         x = Math.cos(ovalAng) * ovalR * 1.12;
         y = Math.sin(ovalAng) * ovalR * 0.7;
         z = gauss(rng) * 0.055 + 0.04 * Math.sin(ovalAng * 3);
+      } else if (shape === "ripple") {
+        var band = rng();
+        if (band < 0.32) {
+          var discR = Math.pow(rng(), 0.7) * 0.62;
+          var discAng = rng() * Math.PI * 2;
+          x = Math.cos(discAng) * discR * 1.08;
+          y = Math.sin(discAng) * discR * 0.76;
+          z = gauss(rng) * 0.055;
+        } else if (band < 0.74) {
+          var lensR = 0.82 + gauss(rng) * 0.09;
+          var lensAng = rng() * Math.PI * 2;
+          x = Math.cos(lensAng) * lensR * 1.12;
+          y = Math.sin(lensAng) * lensR * 0.68;
+          z = gauss(rng) * 0.045;
+        } else {
+          var rippleR = 1.05 + rng() * 0.18;
+          var rippleAng = rng() * Math.PI * 2;
+          x = Math.cos(rippleAng) * rippleR * 1.04;
+          y = Math.sin(rippleAng) * rippleR * 0.74;
+          z = gauss(rng) * 0.04 + 0.03 * Math.sin(rippleAng * 4);
+        }
       } else {
         if (rng() < 0.6) {
           var center = rng() < 0.5 ? -1 : 1;
@@ -1098,15 +1223,21 @@
   /* ---------- Layout / camera ---------- */
 
   function getLayout() {
-    return shouldUseMobileLayout() ? LAYOUT_MOBILE : LAYOUT_DESKTOP;
+    if (!shouldUseMobileLayout()) {
+      return LAYOUT_DESKTOP;
+    }
+    return window.innerHeight < 700 ? LAYOUT_MOBILE_COMPACT : LAYOUT_MOBILE;
   }
 
   function applyLayout(updateCameraState) {
     var layout = view.layout;
+    document.body.classList.toggle("layout-compact", !!(layout.compact || (window.innerHeight < 700 && !layout.mobile)));
     GALAXY_DATA.forEach(function (g) {
       var entity = galaxyEntities[g.id];
       var pos = layout.galaxies[g.id];
       entity.group.position.set(pos[0], pos[1], pos[2]);
+      var scale = layout.galaxyScale || 1;
+      entity.group.scale.set(scale, scale, scale);
     });
     experienceGroup.position.set(layout.experience[0], layout.experience[1], layout.experience[2]);
     experienceGroup.scale.set(layout.experienceScale, layout.experienceScale, layout.experienceScale);
@@ -1131,12 +1262,13 @@
       layout.overviewMinRadius,
       layout.overviewHalfWidth / (tanHalfFov * Math.max(0.3, view.aspect))
     );
+    var targetY = layout.overviewTarget[1];
+    if (!layout.mobile && window.innerHeight < 520) {
+      radius = Math.max(radius, 25);
+      targetY = 0.6;
+    }
     return {
-      target: new THREE.Vector3(
-        layout.overviewTarget[0],
-        layout.overviewTarget[1],
-        layout.overviewTarget[2]
-      ),
+      target: new THREE.Vector3(layout.overviewTarget[0], targetY, layout.overviewTarget[2]),
       theta: layout.mobile ? 0.02 : 0,
       phi: 1.32,
       radius: radius
@@ -1276,7 +1408,14 @@
     expPin.setAttribute("aria-hidden", "true");
     var expName = document.createElement("span");
     expName.className = "galaxy-name";
-    expName.textContent = "Experience Solar System";
+    var expFull = document.createElement("span");
+    expFull.className = "galaxy-name-full";
+    expFull.textContent = "Experience Solar System";
+    var expShort = document.createElement("span");
+    expShort.className = "galaxy-name-short";
+    expShort.textContent = "Experience";
+    expName.appendChild(expFull);
+    expName.appendChild(expShort);
     var expMeta = document.createElement("span");
     expMeta.className = "galaxy-meta";
     expMeta.textContent = "6 ROLES · 10+ YEARS";
@@ -1484,8 +1623,9 @@
   }
 
   function showGalaxyIntro(galaxy) {
+    var index = GALAXY_DATA.indexOf(galaxy) + 1;
     panelStart(
-      "PROJECT GALAXY // " + (galaxy.id === "chicken" ? "01" : galaxy.id === "valeria" ? "02" : galaxy.id === "tanks" ? "03" : "04"),
+      "PROJECT GALAXY // " + ("0" + index).slice(-2),
       galaxy.name,
       galaxy.stars.length + " stars · select a star to read a highlight"
     );
@@ -1801,7 +1941,7 @@
   function setHudForMode() {
     if (state.mode === "overview") {
       hudBack.hidden = true;
-      hudCrumb.textContent = "OVERVIEW // 4 GALAXIES + EXPERIENCE";
+      hudCrumb.textContent = "OVERVIEW // 5 GALAXIES + EXPERIENCE";
       panelReopen.hidden = true;
       sceneHint.textContent = "Drag to orbit · Scroll to zoom · Select a galaxy or planet";
     } else if (state.mode === "galaxy") {
